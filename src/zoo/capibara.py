@@ -12,3 +12,9 @@ class Capibara(Animal):
 
     def action(self):
         return "brings happiness!"
+
+
+def test_capibara():
+    carrot = Capibara()
+    assert type(carrot.sound()) == str
+    assert type(carrot.action()) == str
