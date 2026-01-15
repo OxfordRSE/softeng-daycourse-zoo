@@ -12,4 +12,6 @@ class Rabbit(Animal):
         return "purr"
 
     def action(self):
-        return "super fast n not lazy, will will from the tortoise, has learnt his lesson"
+        return "is super fast n not lazy, will win from the tortoise, has learnt his lesson"
+
+    

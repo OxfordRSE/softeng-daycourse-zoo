@@ -1,5 +1,6 @@
 from zoo.elephant import Elephant
 from zoo.kangaroo import Kangaroo
+from zoo.rabbit import Rabbit
 
 
 def test_elephant():
@@ -8,3 +9,6 @@ def test_elephant():
 
 def test_kangaroo():
     assert Kangaroo().describe() == "Roo the Kangaroo says thumps and hops around happily."
+
+def test_rabbit():
+    assert Elephant().describe() == "HoneyBoney the Rabbit says purr and super fast n not lazy, will will from the tortoise, has learnt his lesson"
