@@ -11,4 +11,4 @@ def test_kangaroo():
     assert Kangaroo().describe() == "Roo the Kangaroo says thumps and hops around happily."
 
 def test_rabbit():
-    assert Rabbit().describe() == "HoneyBoney the Rabbit says purr and super fast n not lazy, will will from the tortoise, has learnt his lesson"
+    assert Rabbit().describe() == "HoneyBoney the Rabbit says purr and is super fast n not lazy, will will from the tortoise, has learnt his lesson"
