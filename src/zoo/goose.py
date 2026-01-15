@@ -10,3 +10,7 @@ class Goose(Animal):
 
     def action(self):
         return "attacks anything and everything!"
+
+def test_goose():
+    assert goose.sound == "honk"
+    assert goose.action == "attacks anything and everything!"
